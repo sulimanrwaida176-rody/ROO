@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>رويدون ROIDON | شغف الشوكولاتة.. في كل قطعة</title>
+<meta name="description" content="رويدون براند متخصص في صناعة الشوكولاتة والحلويات: شوكولاتة مصبوبة ومحشوة وبوكسات هدايا وطلبات خاصة وضيافة مناسبات.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+:root{--cocoa:#2A130D;--cocoa2:#4A2418;--cream:#F8E8D2;--cream2:#FFF8EE;--gold:#C99A5B;--gold2:#E2BC83;--rose:#E8A0B4;--ink:#3B1D14}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:'Cairo',sans-serif;background:var(--cream2);color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.7rem 1.4rem;border-radius:999px;font-weight:700;transition:.2s;cursor:pointer}
+.btn-g{background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--cocoa)}.btn-g:hover{filter:brightness(1.08)}
+.btn-o{border:1.5px solid var(--gold);color:var(--cream)}.btn-o:hover{background:var(--gold);color:var(--cocoa)}
+.nav a{padding:.4rem .75rem;border-radius:999px;color:var(--cream);font-weight:600;font-size:.92rem}.nav a:hover{color:var(--gold2)}
+.sec{padding-block:4.5rem}
+.sec-h{text-align:center;margin-bottom:2.5rem}.sec-h h2{font-weight:900;font-size:2rem}.sec-h p{opacity:.7;margin-top:.3rem}
+.sec-h::after{content:"";display:block;width:56px;height:3px;border-radius:2px;background:var(--gold);margin:.9rem auto 0}
+.card{background:#fff;border:1px solid #EBD6B8;border-radius:20px;padding:1.5rem;transition:.25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px -14px rgba(74,36,24,.35)}
+.ico{width:56px;height:56px;border-radius:16px;background:linear-gradient(135deg,var(--gold2),var(--gold));display:flex;align-items:center;justify-content:center;font-size:1.7rem}
+.dark{background:var(--cocoa);color:var(--cream)}
+.fbtn{padding:.4rem 1.1rem;border-radius:999px;border:1px solid #D9BE98;font-weight:600;font-size:.9rem;background:#fff;cursor:pointer;transition:.2s}
+.fbtn.on,.fbtn:hover{background:var(--cocoa2);color:var(--cream);border-color:var(--cocoa2)}
+.bar{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:10px;border-radius:22px;background:#1d0c07;box-shadow:0 30px 60px -20px #000}
+.bar span{aspect-ratio:1;border-radius:10px;background:linear-gradient(145deg,#6b3a28,#3a1b11);box-shadow:inset 0 2px 0 rgba(255,255,255,.18),inset 0 -3px 0 rgba(0,0,0,.35)}
+.field{width:100%;border:1px solid #E2C8A4;border-radius:14px;padding:.8rem 1rem;background:#fff;font-family:inherit}
+.field:focus{outline:3px solid #E7CFA9;border-color:var(--gold)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold2);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
+</style>
+</head>
+<body>
+
+<!-- الهيدر -->
+<header class="sticky top-0 z-50 border-b border-white/10" style="background:rgba(42,19,13,.96);backdrop-filter:blur(8px)">
+  <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-3">
+    <a href="#home" aria-label="رويدون">
+      <img src="logo.png" alt="رويدون ROIDON" class="h-10 w-auto" onerror="this.outerHTML='<span class=&quot;font-black text-xl&quot; style=&quot;color:#E2BC83&quot;>ROIDON رويدون</span>'">
+    </a>
+    <nav class="nav hidden lg:flex" aria-label="التنقل">
+      <a href="#home">الرئيسية</a><a href="#about">من نحن</a><a href="#services">خدماتنا</a><a href="#stats">إنجازاتنا</a><a href="#works">أعمالنا</a><a href="#reviews">آراء العملاء</a><a href="#contact">تواصل</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <a href="#contact" class="btn btn-g !py-2 text-sm">تواصل معنا</a>
+      <button id="mb" class="lg:hidden p-2 rounded-lg border border-white/20 text-white" aria-label="القائمة" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+  <nav id="mn" class="nav hidden flex-col px-4 pb-3 border-t border-white/10 lg:hidden">
+    <a href="#home">الرئيسية</a><a href="#about">من نحن</a><a href="#services">خدماتنا</a><a href="#stats">إنجازاتنا</a><a href="#works">أعمالنا</a><a href="#reviews">آراء العملاء</a><a href="#contact">تواصل</a>
+  </nav>
+</header>
+
+<main>
+<!-- البانر -->
+<section id="home" class="dark relative overflow-hidden" style="background:radial-gradient(circle at 25% 40%,#6b3a28 0,#2A130D 55%)">
+  <div class="max-w-6xl mx-auto px-4 py-16 md:py-24 grid md:grid-cols-2 gap-12 items-center">
+    <div class="text-center md:text-start">
+      <span class="inline-block text-xs font-bold px-4 py-1 rounded-full border border-[var(--gold)] text-[var(--gold2)]">براند شوكولاتة وحلويات</span>
+      <h1 class="font-black text-4xl md:text-6xl leading-tight mt-5">شغف الشوكولاتة..<br><span style="color:var(--gold2)">في كل قطعة</span></h1>
+      <p class="mt-5 leading-8 max-w-lg mx-auto md:mx-0 opacity-85">نصنع الشوكولاتة والحلويات بحب واهتمام بالتفاصيل، لنضيف لمسة من السعادة لكل مناسبة.</p>
+      <div class="mt-7 flex flex-wrap gap-3 justify-center md:justify-start">
+        <a href="https://wa.me/249919858243" target="_blank" rel="noopener" class="btn btn-g">تواصل معنا</a>
+        <a href="#services" class="btn btn-o">استكشف خدماتنا</a>
+      </div>
+      <p class="mt-6 italic text-[var(--gold2)]" dir="ltr">A Little Chocolate, A Lot of Happiness. ♡</p>
+    </div>
+    <div class="flex justify-center" aria-hidden="true">
+      <div class="relative w-72 md:w-96">
+        <div class="absolute -inset-10 rounded-full" style="background:radial-gradient(circle,rgba(226,188,131,.35),transparent 65%)"></div>
+        <div class="bar relative" style="transform:rotate(-6deg)"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        <div class="absolute -bottom-6 -left-6 text-6xl">🍫</div><div class="absolute -top-8 -right-4 text-5xl">🍬</div>
+      </div>
+    </div>
+  </div>
+  <!-- شركاء النجاح -->
+  <div class="border-t border-white/10">
+    <div class="max-w-6xl mx-auto px-4 py-8 text-center">
+      <p class="text-sm font-bold text-[var(--gold2)] mb-4">شركاء النجاح</p>
+      <div id="partners" class="grid grid-cols-2 md:grid-cols-4 gap-4"></div>
+    </div>
+  </div>
+</section>
+
+<!-- من نحن -->
+<section id="about" class="sec" style="background:var(--cream)">
+  <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <span class="inline-block text-xs font-bold px-3 py-1 rounded-full bg-white border border-[#E2C8A4]">من نحن</span>
+      <h2 class="font-black text-3xl md:text-4xl mt-3">نبذة عنا</h2>
+      <p class="mt-4 leading-9">رويدون هو براند متخصص في صناعة الشوكولاتة والحلويات، نقدم منتجات مصنوعة بحب واهتمام بالتفاصيل، لنضيف لمسة من السعادة لكل مناسبة.</p>
+      <p class="mt-3 leading-9">نسعى لتقديم تجربة مميزة تجمع بين المذاق اللذيذ، الشكل الأنيق والجودة، مع الاهتمام بتنوع المنتجات وتلبية رغبات عملائنا.</p>
+      <ul class="mt-5 space-y-2 font-semibold">
+        <li>✓ مذاق لذيذ</li><li>✓ شكل أنيق</li><li>✓ جودة واهتمام بالتفاصيل</li><li>✓ تنوع في المنتجات</li>
+      </ul>
+    </div>
+    <div class="rounded-3xl p-10 text-center text-white" style="background:linear-gradient(145deg,var(--cocoa2),var(--cocoa))">
+      <div class="text-7xl">🍫</div>
+      <p class="font-black text-3xl mt-3" style="color:var(--gold2)">ROIDON</p>
+      <p class="text-xl mt-1">رويدون</p>
+      <p class="mt-4 italic opacity-80" dir="ltr">A Little Chocolate, A Lot of Happiness.</p>
+    </div>
+  </div>
+</section>
+
+<!-- خدماتنا -->
+<section id="services" class="sec">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="sec-h"><h2>خدماتنا</h2><p>Our Services</p></div>
+    <div id="svc" class="grid md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+  </div>
+</section>
+
+<!-- الإحصائيات -->
+<section id="stats" class="sec dark">
+  <div class="max-w-5xl mx-auto px-4">
+    <div class="sec-h"><h2>إنجازاتنا بالأرقام</h2><p>Our Achievements</p></div>
+    <div class="grid sm:grid-cols-3 gap-5 text-center">
+      <div class="rounded-2xl p-8 border border-white/10 bg-white/5"><div class="text-5xl font-black" style="color:var(--gold2)"><span data-c="5">0</span>+</div><p class="mt-2 opacity-85">طلبيات تم تنفيذها</p></div>
+      <div class="rounded-2xl p-8 border border-white/10 bg-white/5"><div class="text-5xl font-black" style="color:var(--gold2)"><span data-c="100">0</span>%</div><p class="mt-2 opacity-85">اهتمام بتفاصيل كل طلب</p></div>
+      <div class="rounded-2xl p-8 border border-white/10 bg-white/5"><div class="text-5xl font-black" style="color:var(--gold2)"><span data-c="6">0</span></div><p class="mt-2 opacity-85">خدمات ومنتجات متنوعة</p></div>
+    </div>
+    <p class="text-center mt-8 opacity-80">هدفنا الوصول إلى المزيد من محبي الشوكولاتة ♡</p>
+  </div>
+</section>
+
+<!-- أحدث الأعمال -->
+<section id="works" class="sec" style="background:var(--cream)">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="sec-h"><h2>أحدث أعمالنا</h2><p>نماذج من منتجاتنا وطلباتنا</p></div>
+    <div id="filters" class="flex flex-wrap justify-center gap-2 mb-8" role="group" aria-label="تصفية الأعمال"></div>
+    <div id="grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+  </div>
+</section>
+
+<!-- آراء العملاء -->
+<section id="reviews" class="sec">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="sec-h"><h2>آراء عملائنا</h2><p>ماذا يقول عملاؤنا عن تجربتهم</p></div>
+    <div id="rev" class="grid md:grid-cols-3 gap-5"></div>
+  </div>
+</section>
+
+<!-- التواصل -->
+<section id="contact" class="sec dark" style="background:radial-gradient(circle at 80% 0,#4A2418,#2A130D 60%)">
+  <div class="max-w-5xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-start">
+    <div>
+      <h2 class="font-black text-3xl md:text-4xl">تواصل معنا</h2>
+      <p class="mt-3 leading-8 opacity-85">اطلب بوكساً لهديتك أو صمّم طلبيتك الخاصة. اكتب لنا وسنرد عليك عبر الواتساب.</p>
+      <a href="tel:0919858243" dir="ltr" class="inline-block mt-5 text-3xl font-black" style="color:var(--gold2)">0919858243</a>
+      <div class="mt-5"><a href="https://wa.me/249919858243" target="_blank" rel="noopener" class="btn btn-g">فتح الواتساب</a></div>
+    </div>
+    <form id="f" class="rounded-3xl p-6 space-y-3 text-[var(--ink)]" style="background:var(--cream2)">
+      <input class="field" name="n" placeholder="الاسم" required aria-label="الاسم">
+      <select class="field" name="s" aria-label="الخدمة المطلوبة" id="sel"></select>
+      <textarea class="field" name="m" rows="4" placeholder="اكتب تفاصيل طلبك" required aria-label="الرسالة"></textarea>
+      <button class="btn btn-g w-full justify-center" type="submit">أرسل عبر الواتساب</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer style="background:#1d0c07;color:var(--cream)">
+  <div class="max-w-6xl mx-auto px-4 py-10 grid md:grid-cols-3 gap-8 text-center md:text-start">
+    <div>
+      <img src="logo.png" alt="رويدون ROIDON" class="h-12 w-auto mx-auto md:mx-0" onerror="this.outerHTML='<span class=&quot;font-black text-xl&quot; style=&quot;color:#E2BC83&quot;>ROIDON رويدون</span>'">
+      <p class="mt-3 text-sm opacity-75">شغف الشوكولاتة.. في كل قطعة</p>
+    </div>
+    <nav class="nav flex flex-wrap justify-center md:justify-start content-start gap-1" aria-label="روابط سريعة">
+      <a href="#about">من نحن</a><a href="#services">خدماتنا</a><a href="#works">أعمالنا</a><a href="#reviews">آراء العملاء</a><a href="#contact">تواصل</a>
+    </nav>
+    <div class="text-sm leading-8"><p dir="ltr" class="md:text-start">📞 0919858243</p><p>هدفنا الوصول إلى المزيد من محبي الشوكولاتة ♡</p></div>
+  </div>
+  <p class="text-center text-xs opacity-60 py-4 border-t border-white/10" dir="ltr">ROIDON — A Little Chocolate, A Lot of Happiness. © <span id="y"></span></p>
+</footer>
+
+<script>
+const WA='249919858243';
+/* ===== بيانات قابلة للتعديل ===== */
+const SERVICES=[["🍫","الشوكولاتة المصبوبة","شوكولاتة بأشكال وتصاميم متنوعة."],["🍬","الشوكولاتة المحشوة","قطع شوكولاتة بحشوات ونكهات مختلفة."],["🥣","صوص الشوكولاتة","صوص غني ولذيذ لمحبي الشوكولاتة."],["🎁","بوكسات الشوكولاتة","تجهيز بوكسات أنيقة للهدايا والمناسبات."],["✨","الطلبات الخاصة","تصميم وتجهيز طلبيات حسب رغبة العميل."],["🎉","ضيافة المناسبات","توفير الشوكولاتة للمناسبات والتجمعات."]];
+/* أضف img:"photo.jpg" لأي عمل لعرض صورة حقيقية */
+const WORKS=[{c:"مصبوبة",t:"قطع مصبوبة بأشكال متنوعة",e:"🍫"},{c:"محشوة",t:"قطع محشوة بنكهات مختلفة",e:"🍬"},{c:"صوص",t:"صوص شوكولاتة غني",e:"🥣"},{c:"بوكسات",t:"بوكس هدايا أنيق",e:"🎁"},{c:"طلبات خاصة",t:"طلبية مصممة حسب الرغبة",e:"✨"},{c:"مناسبات",t:"ضيافة شوكولاتة للتجمعات",e:"🎉"}];
+/* أضف آراء حقيقية هنا: {name:"الاسم",text:"النص"} */
+const REVIEWS=[{name:"اسم العميل",text:"سيظهر هنا رأي عميل حقيقي."},{name:"اسم العميل",text:"سيظهر هنا رأي عميل حقيقي."},{name:"اسم العميل",text:"سيظهر هنا رأي عميل حقيقي."}];
+/* أضف شعارات الشركاء هنا: {name:"الاسم",img:"partner.png"} */
+const PARTNERS=[{},{},{},{}];
+
+document.getElementById('svc').innerHTML=SERVICES.map(s=>`<div class="card"><div class="ico">${s[0]}</div><h3 class="font-bold text-lg mt-4">${s[1]}</h3><p class="mt-1 opacity-75 leading-7">${s[2]}</p></div>`).join('');
+document.getElementById('sel').innerHTML='<option value="">الخدمة المطلوبة (اختياري)</option>'+SERVICES.map(s=>`<option>${s[1]}</option>`).join('');
+document.getElementById('partners').innerHTML=PARTNERS.map(p=>p.img?`<img src="${p.img}" alt="${p.name||''}" class="h-12 mx-auto object-contain">`:`<div class="h-12 rounded-xl border border-dashed border-white/25 flex items-center justify-center text-xs opacity-60">شعار شريك</div>`).join('');
+document.getElementById('rev').innerHTML=REVIEWS.map(r=>`<figure class="card"><div class="text-4xl" style="color:var(--gold)">❝</div><blockquote class="leading-8 mt-1">${r.text}</blockquote><div class="mt-3" style="color:var(--gold)" aria-label="5 نجوم">★★★★★</div><figcaption class="font-bold mt-1">${r.name}</figcaption></figure>`).join('');
+
+/* الأعمال + الفلتر */
+const cats=['الكل',...new Set(WORKS.map(w=>w.c))];
+const fb=document.getElementById('filters'),gr=document.getElementById('grid');
+fb.innerHTML=cats.map((c,i)=>`<button class="fbtn${i?'':' on'}" data-f="${c}" aria-pressed="${!i}">${c}</button>`).join('');
+gr.innerHTML=WORKS.map(w=>`<article class="card !p-0 overflow-hidden" data-c="${w.c}"><div class="h-44 flex items-center justify-center text-6xl" style="background:linear-gradient(145deg,#6b3a28,#2A130D)">${w.img?`<img src="${w.img}" alt="${w.t}" class="w-full h-full object-cover">`:w.e}</div><div class="p-5"><span class="text-xs font-bold px-3 py-1 rounded-full" style="background:var(--cream)">${w.c}</span><h3 class="font-bold text-lg mt-2">${w.t}</h3></div></article>`).join('');
+fb.onclick=e=>{const b=e.target.closest('.fbtn');if(!b)return;
+  fb.querySelectorAll('.fbtn').forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b)});
+  gr.querySelectorAll('[data-c]').forEach(a=>a.classList.toggle('hidden',b.dataset.f!=='الكل'&&a.dataset.c!==b.dataset.f))};
+
+/* القائمة */
+const mb=document.getElementById('mb'),mn=document.getElementById('mn');
+const tg=o=>{mn.classList.toggle('hidden',!o);mn.classList.toggle('flex',o);mb.setAttribute('aria-expanded',o)};
+mb.onclick=()=>tg(mn.classList.contains('hidden'));mn.querySelectorAll('a').forEach(a=>a.onclick=()=>tg(false));
+
+/* عدّادات */
+const run=()=>document.querySelectorAll('[data-c]').forEach(el=>{if(!el.dataset.c||el.closest('#grid'))return;const t=+el.dataset.c,st=Math.max(1,Math.round(t/40));let n=0;const id=setInterval(()=>{n=Math.min(t,n+st);el.textContent=n;if(n>=t)clearInterval(id)},30)});
+new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){run();o.disconnect()}}),{threshold:.3}).observe(document.getElementById('stats'));
+
+/* نموذج -> واتساب */
+document.getElementById('f').onsubmit=e=>{e.preventDefault();const d=new FormData(e.target);
+ const msg=`مرحباً رويدون، أنا ${d.get('n')}.\n${d.get('s')?'الخدمة: '+d.get('s')+'\n':''}${d.get('m')}`;
+ window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`,'_blank')};
+document.getElementById('y').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
